@@ -1,0 +1,30 @@
+### GET route that returns a message: "Olá mundo"
+GET http://localhost:8080/firstController/firstMethod
+
+### GET route that returns a message based on the parameter {id}
+GET http://localhost:8080/firstController/firstMethodWithParams/1
+
+### GET route that returns a message based on the fixed query params {id}
+GET http://localhost:8080/firstController/firstMethodWithParams/1
+
+###
+### GET route that returns message query parameters based on the mapping of query params.
+GET http://localhost:8080/firstController/methodWithQueryParasm2?id=123&nome=Gui
+
+### POST route that sends a JSON body to methodWithBodyParams
+POST http://localhost:8080/firstController/methodWithBodyParams
+Content-Type: application/json
+
+{
+    "username": "Gui"
+}
+
+### POST route that sends a header param to methodWithHeadersParams
+POST http://localhost:8080/firstController/methodWithHeadersParams
+name: Guilherme
+
+### GET route that demonstrates methodWithResponseEntity returning a User
+GET http://localhost:8080/firstController/methodWithResponseEntity/5
+
+### GET route that uses the component controller
+GET http://localhost:8080/component/
